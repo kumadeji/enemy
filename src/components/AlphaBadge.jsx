@@ -1,7 +1,7 @@
 export default function AlphaBadge() {
   return (
     <div className="alpha-ribbon">
-      АЛЬФА 5
+      АЛЬФА 6
     </div>
   );
 }
