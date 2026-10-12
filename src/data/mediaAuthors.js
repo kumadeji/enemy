@@ -51,15 +51,5 @@ export const MEDIA_AUTHORS = [
       { platform: "instagram", url: "https://instagram.com/potatolyosha" },
       { platform: "tiktok",    url: "https://tiktok.com/@potatolyosha" }
     ]
-  },
-  {
-    id: "voin",
-    name: "Voin",
-    avatar: "/avatars/voin.jpg",
-    color: "#82d9ff",
-    links: [
-      { platform: "youtube",   url: "https://youtube.com/@VoinSH" },
-      { platform: "tiktok",    url: "https://tiktok.com/@glacksame" }
-    ]
   }
 ];
