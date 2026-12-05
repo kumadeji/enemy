@@ -1,17 +1,17 @@
 export const GAMES = ["Arma Reforger", "Squad"];
 
-export const COMPOSITIONS_ORDER = ["Личный состав", "Запас", "Отбор", "Отставка"];
+export const COMPOSITIONS_ORDER = ["Офицерский состав", "Личный состав", "Отбор", "Отставка"];
 
 export const POSITIONS_BY_COMPOSITION = {
   "Отбор": ["Новобранец", "Принятый новобранец"],
-  "Запас": ["Боец"],
-  "Личный состав": ["Боец", "Зам. командира батальона", "Командир батальона"],
+  "Личный состав": ["Боец"],
+  "Офицерский состав": ["Боец", "Зам. командира батальона", "Командир батальона"],
   "Отставка": ["Дезертир", "Бывший боец", "Непринятый боец", "Уволенный боец"]
 };
 
 export const COMPOSITION_RANK = {
-  "Личный состав": 1,
-  "Запас": 2,
+  "Офицерский состав": 1,
+  "Личный состав": 2,
   "Отбор": 3,
   "Отставка": 4
 };
@@ -47,8 +47,8 @@ export const SQUAD_LEADER_FORMS = ["Командир отделения", "Ко�
 
 // Отдельная палитра для СОСТАВОВ — не пересекается с палитрой должностей
 export const COMPOSITION_COLORS = {
-  "Личный состав": "#d69e2e",
-  "Запас": "#4caf6d",
+  "Офицерский состав": "#d69e2e",
+  "Личный состав": "#4caf6d",
   "Отбор": "#5b8fd6",
   "Отставка": "#6b7076"
 };
@@ -80,7 +80,7 @@ export function defaultGameRole() {
 
 export function hasRosterAccess(gameRole) {
   if (!gameRole) return false;
-  return gameRole.composition === "Запас" || gameRole.composition === "Личный состав";
+  return gameRole.composition === "Личный состав" || gameRole.composition === "Офицерский состав";
 }
 
 export function isHiddenComposition(composition) {
@@ -88,5 +88,5 @@ export function isHiddenComposition(composition) {
 }
 
 export function canBeSquadLeader(composition) {
-  return composition === "Запас" || composition === "Личный состав";
+  return composition === "Личный состав" || composition === "Офицерский состав";
 }

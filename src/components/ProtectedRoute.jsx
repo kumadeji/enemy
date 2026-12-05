@@ -32,7 +32,7 @@ export default function ProtectedRoute({ require = "auth", children }) {
         <main className="container">
           <div className="card access-denied">
             <h2>Доступ ограничен</h2>
-            <p>Личные дела других бойцов доступны участникам от состава «Запас» и выше.</p>
+            <p>Личные дела других бойцов доступны участникам от личного состава и выше.</p>
             <p>По всем вопросам вы можете обратиться к комбату или его заместителям в Discord.</p>
           </div>
         </main>
@@ -47,7 +47,7 @@ export default function ProtectedRoute({ require = "auth", children }) {
         <main className="container">
           <div className="card access-denied">
             <h2>Доступ ограничен</h2>
-            <p>Штаб Arma Reforger доступен участникам направления от состава «Запас» и выше.</p>
+            <p>Штаб Arma Reforger доступен участникам направления от личного состава и выше.</p>
           </div>
         </main>
       );

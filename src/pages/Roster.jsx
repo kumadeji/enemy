@@ -86,7 +86,7 @@ export default function Roster() {
 
       {!currentUser && (
         <p className="hint">
-          Личные дела бойцов доступны от состава «Запас» и выше.
+          Личные дела бойцов доступны от «Личного состава» и выше.
           {" "}<Link to="/apply">Подать заявку на вступление</Link> или <Link to="/login">войти</Link>.
         </p>
       )}

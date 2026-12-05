@@ -38,7 +38,7 @@ export default function Home() {
 		<YouTubeEmbed videoId="L372YQEQsWU" title="Трейлер клана ENEMY" />
 		<p className="hint"><b>Как вступить в клан и начать играть с нами:</b></p>
 		<YouTubeEmbed videoId="11yUiU-9N24" title="Как вступить в клан ENEMY" />
-		<p className="hint">Ещё больше видео от наших соклановцев — в секции <b>«Видео»</b>!</p>
+		<p className="hint">Ещё больше видео от наших соклановцев — в секции <Link to="/media"><b>«Видео»</b></Link>!</p>
 	  </section>
 	  
 	  <section className="card">
